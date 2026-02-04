@@ -1,0 +1,380 @@
+﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AURA INTERIORS TESTING Premium Interior Design</title>
+
+    <!-- Fonts + Icons + Tailwind CDN -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: { accent: '#9B7BFF' },
+            backgroundImage: { 'dots': "radial-gradient(rgba(0,0,0,0.02) 1px, transparent 1px)" }
+          }
+        }
+      }
+    </script>
+
+    <!-- Optional local styles -->
+    <link rel="stylesheet" href="style.css">
+    <style>
+      html { scroll-behavior: smooth; }
+      body { font-family: 'Poppins', sans-serif; }
+    </style>
+  </head>
+  <body class="bg-white text-gray-800">
+
+    <!-- Navbar -->
+    <header class="sticky top-0 z-40 bg-white/80 backdrop-blur-md shadow-sm">
+      <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+        <a href="#home" class="text-xl font-bold tracking-widest">AURA INTERIORS</a>
+
+        <nav class="hidden md:flex gap-6 items-center">
+          <a href="#home" class="text-gray-700 hover:text-accent transition">Home</a>
+          <a href="#services" class="text-gray-700 hover:text-accent transition">Services</a>
+          <a href="#projects" class="text-gray-700 hover:text-accent transition">Projects</a>
+          <a href="#about" class="text-gray-700 hover:text-accent transition">About</a>
+          <a href="#testimonials" class="text-gray-700 hover:text-accent transition">Testimonials</a>
+          <a href="#contact" class="text-gray-700 hover:text-accent transition">Contact</a>
+        </nav>
+
+        <div class="hidden md:flex items-center gap-4">
+          <a href="#contact" class="py-2 px-4 bg-accent text-white rounded-full text-sm hover:opacity-95 transition">Get Free Consultation</a>
+        </div>
+
+        <button id="menuBtn" aria-label="menu" class="md:hidden text-2xl">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+
+      <!-- Mobile menu -->
+      <div id="mobileMenu" class="md:hidden bg-white/95 border-t border-gray-100 hidden">
+        <div class="px-6 py-4 flex flex-col gap-3">
+          <a href="#home" class="block py-2">Home</a>
+          <a href="#services" class="block py-2">Services</a>
+          <a href="#projects" class="block py-2">Projects</a>
+          <a href="#about" class="block py-2">About</a>
+          <a href="#testimonials" class="block py-2">Testimonials</a>
+          <a href="#contact" class="block py-2">Contact</a>
+          <a href="#contact" class="mt-2 py-2 px-4 bg-accent text-white rounded-full text-center">Get Free Consultation</a>
+        </div>
+      </div>
+    </header>
+
+    <!-- Hero -->
+    <section id="home" class="pt-12">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+          <div class="relative">
+            <div class="p-10 rounded-3xl" style="background:linear-gradient(135deg, rgba(155,123,255,0.06), rgba(0,0,0,0.02));">
+              <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight">Premium Interior Design for Modern Homes
+                MADE FOR SCHOOL GMSS BAJAURA
+              </h1>
+              <p class="mt-6 text-gray-600 max-w-xl">We design kitchens, bedrooms, living rooms, and full home interiors.</p>
+              <div class="mt-8 flex gap-4">
+                <a href="#contact" class="inline-block py-3 px-5 bg-accent text-white rounded-lg shadow hover:translate-y-[-2px] transition">Get Free Consultation</a>
+                <a href="#projects" class="inline-block py-3 px-5 border border-gray-200 rounded-lg hover:bg-gray-50 transition">View Projects</a>
+              </div>
+            </div>
+
+            <div class="mt-6 rounded-2xl overflow-hidden shadow-lg hidden md:block">
+              <img src="https://picsum.photos/seed/hero/800/500" alt="hero" class="w-full h-56 object-cover">
+            </div>
+          </div>
+
+          <div class="relative">
+            <div class="rounded-2xl overflow-hidden shadow-xl">
+              <img src="https://picsum.photos/seed/hero2/900/700" alt="interior" class="w-full h-full object-cover">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="py-20">
+      <div class="max-w-7xl mx-auto px-6">
+        <h2 class="text-3xl font-semibold">Our Services</h2>
+        <p class="mt-2 text-gray-600">Tailored solutions for every room and style.</p>
+
+        <div class="mt-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div class="p-6 bg-white rounded-xl shadow hover:shadow-md transition flex gap-4 items-start">
+            <div class="text-3xl text-accent"><i class="fas fa-utensils"></i></div>
+            <div>
+              <h3 class="font-semibold">Modular Kitchen</h3>
+              <p class="text-sm text-gray-600">Efficient layouts and premium finishes.</p>
+            </div>
+          </div>
+
+          <div class="p-6 bg-white rounded-xl shadow hover:shadow-md transition flex gap-4 items-start">
+            <div class="text-3xl text-accent"><i class="fas fa-couch"></i></div>
+            <div>
+              <h3 class="font-semibold">Living Room</h3>
+              <p class="text-sm text-gray-600">Comfortable, modern living spaces.</p>
+            </div>
+          </div>
+
+          <div class="p-6 bg-white rounded-xl shadow hover:shadow-md transition flex gap-4 items-start">
+            <div class="text-3xl text-accent"><i class="fas fa-bed"></i></div>
+            <div>
+              <h3 class="font-semibold">Bedroom</h3>
+              <p class="text-sm text-gray-600">Serene bedrooms for restful nights.</p>
+            </div>
+          </div>
+
+          <div class="p-6 bg-white rounded-xl shadow hover:shadow-md transition flex gap-4 items-start">
+            <div class="text-3xl text-accent"><i class="fas fa-lightbulb"></i></div>
+            <div>
+              <h3 class="font-semibold">False Ceiling</h3>
+              <p class="text-sm text-gray-600">Ambient lighting and clean lines.</p>
+            </div>
+          </div>
+
+          <div class="p-6 bg-white rounded-xl shadow hover:shadow-md transition flex gap-4 items-start">
+            <div class="text-3xl text-accent"><i class="fas fa-closet"></i></div>
+            <div>
+              <h3 class="font-semibold">Wardrobe</h3>
+              <p class="text-sm text-gray-600">Smart storage solutions and finishes.</p>
+            </div>
+          </div>
+
+          <div class="p-6 bg-white rounded-xl shadow hover:shadow-md transition flex gap-4 items-start">
+            <div class="text-3xl text-accent"><i class="fas fa-house-chimney"></i></div>
+            <div>
+              <h3 class="font-semibold">Full Home Interior</h3>
+              <p class="text-sm text-gray-600">Complete styling for entire homes.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="py-20 bg-gray-50">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="flex items-center justify-between">
+          <div>
+            <h2 class="text-3xl font-semibold">Projects</h2>
+            <p class="mt-2 text-gray-600">Selected works across styles and budgets.</p>
+          </div>
+        </div>
+
+        <div class="mt-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div class="project-card bg-white rounded-xl overflow-hidden shadow hover:shadow-lg transition cursor-pointer" data-img="https://picsum.photos/seed/p1/900/700" data-title="Oakwood 2BHK" data-tags="2BHK  Modern  Minimal">
+            <img src="https://picsum.photos/seed/p1/600/400" alt="p1" class="w-full h-44 object-cover">
+            <div class="p-4">
+              <h3 class="font-semibold">Oakwood 2BHK</h3>
+              <div class="mt-2 text-xs text-gray-500">2BHK  Modern  Minimal</div>
+            </div>
+          </div>
+
+          <div class="project-card bg-white rounded-xl overflow-hidden shadow hover:shadow-lg transition cursor-pointer" data-img="https://picsum.photos/seed/p2/900/700" data-title="Serene Studio" data-tags="Studio  Contemporary">
+            <img src="https://picsum.photos/seed/p2/600/400" alt="p2" class="w-full h-44 object-cover">
+            <div class="p-4">
+              <h3 class="font-semibold">Serene Studio</h3>
+              <div class="mt-2 text-xs text-gray-500">Studio  Contemporary</div>
+            </div>
+          </div>
+
+          <div class="project-card bg-white rounded-xl overflow-hidden shadow hover:shadow-lg transition cursor-pointer" data-img="https://picsum.photos/seed/p3/900/700" data-title="Minimal Family Home" data-tags="3BHK  Minimal">
+            <img src="https://picsum.photos/seed/p3/600/400" alt="p3" class="w-full h-44 object-cover">
+            <div class="p-4">
+              <h3 class="font-semibold">Minimal Family Home</h3>
+              <div class="mt-2 text-xs text-gray-500">3BHK  Minimal</div>
+            </div>
+          </div>
+
+          <div class="project-card bg-white rounded-xl overflow-hidden shadow hover:shadow-lg transition cursor-pointer" data-img="https://picsum.photos/seed/p4/900/700" data-title="Contemporary Kitchen" data-tags="Kitchen  Modern">
+            <img src="https://picsum.photos/seed/p4/600/400" alt="p4" class="w-full h-44 object-cover">
+            <div class="p-4">
+              <h3 class="font-semibold">Contemporary Kitchen</h3>
+              <div class="mt-2 text-xs text-gray-500">Kitchen  Modern</div>
+            </div>
+          </div>
+
+          <div class="project-card bg-white rounded-xl overflow-hidden shadow hover:shadow-lg transition cursor-pointer" data-img="https://picsum.photos/seed/p5/900/700" data-title="Cozy Bedroom" data-tags="Bedroom  Cozy">
+            <img src="https://picsum.photos/seed/p5/600/400" alt="p5" class="w-full h-44 object-cover">
+            <div class="p-4">
+              <h3 class="font-semibold">Cozy Bedroom</h3>
+              <div class="mt-2 text-xs text-gray-500">Bedroom  Cozy</div>
+            </div>
+          </div>
+
+          <div class="project-card bg-white rounded-xl overflow-hidden shadow hover:shadow-lg transition cursor-pointer" data-img="https://picsum.photos/seed/p6/900/700" data-title="Urban Loft" data-tags="Loft  Industrial">
+            <img src="https://picsum.photos/seed/p6/600/400" alt="p6" class="w-full h-44 object-cover">
+            <div class="p-4">
+              <h3 class="font-semibold">Urban Loft</h3>
+              <div class="mt-2 text-xs text-gray-500">Loft  Industrial</div>
+            </div>
+          </div>
+
+          <div class="project-card bg-white rounded-xl overflow-hidden shadow hover:shadow-lg transition cursor-pointer" data-img="https://picsum.photos/seed/p7/900/700" data-title="Elegant Dining" data-tags="Dining  Elegant">
+            <img src="https://picsum.photos/seed/p7/600/400" alt="p7" class="w-full h-44 object-cover">
+            <div class="p-4">
+              <h3 class="font-semibold">Elegant Dining</h3>
+              <div class="mt-2 text-xs text-gray-500">Dining  Elegant</div>
+            </div>
+          </div>
+
+          <div class="project-card bg-white rounded-xl overflow-hidden shadow hover:shadow-lg transition cursor-pointer" data-img="https://picsum.photos/seed/p8/900/700" data-title="Monochrome Suite" data-tags="Suite  Monochrome">
+            <img src="https://picsum.photos/seed/p8/600/400" alt="p8" class="w-full h-44 object-cover">
+            <div class="p-4">
+              <h3 class="font-semibold">Monochrome Suite</h3>
+              <div class="mt-2 text-xs text-gray-500">Suite  Monochrome</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Modal -->
+    <div id="modal" class="fixed inset-0 bg-black/60 hidden items-center justify-center z-50">
+      <div class="bg-white rounded-xl max-w-3xl w-[92%] overflow-hidden shadow-xl transform transition-transform duration-200">
+        <div class="relative">
+          <button id="modalClose" class="absolute right-4 top-4 text-xl text-gray-600"><i class="fas fa-times"></i></button>
+          <img id="modalImg" src="" alt="modal" class="w-full h-72 object-cover">
+        </div>
+        <div class="p-6">
+          <h3 id="modalTitle" class="font-semibold text-xl">Title</h3>
+          <p id="modalTags" class="mt-2 text-sm text-gray-500">Tags</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- About -->
+    <section id="about" class="py-20">
+      <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-8 items-start">
+        <div>
+          <h2 class="text-3xl font-semibold">About AURA INTERIORS</h2>
+          <p class="mt-4 text-gray-600">AURA INTERIORS blends aesthetics with function to craft living spaces that speak to your lifestyle. We deliver thoughtful design, attention to detail, and professional execution across residential interiors.</p>
+          <p class="mt-4 text-gray-600">We believe in minimal, luxury-driven design that creates warmth and modern elegance.</p>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+          <div class="p-6 bg-white rounded-xl shadow text-center">
+            <div class="text-3xl font-bold">100+</div>
+            <div class="text-sm text-gray-500 mt-1">Projects</div>
+          </div>
+          <div class="p-6 bg-white rounded-xl shadow text-center">
+            <div class="text-3xl font-bold">8+</div>
+            <div class="text-sm text-gray-500 mt-1">Years Experience</div>
+          </div>
+          <div class="p-6 bg-white rounded-xl shadow text-center">
+            <div class="text-3xl font-bold">4.9</div>
+            <div class="text-sm text-gray-500 mt-1">Rating</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="py-20 bg-gray-50">
+      <div class="max-w-7xl mx-auto px-6">
+        <h2 class="text-3xl font-semibold">What Clients Say</h2>
+        <div class="mt-8 grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div class="p-6 bg-white rounded-xl shadow">
+            <div class="flex items-center gap-3">
+              <div class="w-12 h-12 rounded-full bg-gray-200"></div>
+              <div>
+                <div class="font-semibold">Subhash.s</div>
+                <div class="text-sm text-gray-500">Bajaura</div>
+              </div>
+            </div>
+            <div class="mt-4 text-gray-600">Excellent experience  transformed our home into a calm, modern space.</div>
+            <div class="mt-4 text-yellow-400">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            </div>
+          </div>
+
+          <div class="p-6 bg-white rounded-xl shadow">
+            <div class="flex items-center gap-3">
+              <div class="w-12 h-12 rounded-full bg-gray-200"></div>
+              <div>
+                <div class="font-semibold">Kamlesh.B</div>
+                <div class="text-sm text-gray-500">kullu</div>
+              </div>
+            </div>
+            <div class="mt-4 text-gray-600">Professional team, delivered on time  beautiful kitchen design.</div>
+            <div class="mt-4 text-yellow-400">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+            </div>
+          </div>
+
+          <div class="p-6 bg-white rounded-xl shadow">
+            <div class="flex items-center gap-3">
+              <div class="w-12 h-12 rounded-full bg-gray-200"></div>
+              <div>
+                <div class="font-semibold">Ishant.D</div>
+                <div class="text-sm text-gray-500">Delhi</div>
+              </div>
+            </div>
+            <div class="mt-4 text-gray-600">Thoughtful design and great communication throughout.</div>
+            <div class="mt-4 text-yellow-400">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="py-20">
+      <div class="max-w-4xl mx-auto px-6">
+        <h2 class="text-3xl font-semibold">Get in Touch</h2>
+        <p class="mt-2 text-gray-600">Schedule a free consultation or ask a question.</p>
+        <div class="mt-8 bg-white rounded-xl shadow p-6">
+          <form id="contactForm" class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div>
+              <label class="text-sm text-gray-600">Name</label>
+              <input type="text" id="name" class="mt-1 w-full border border-gray-200 rounded-md p-3" required>
+            </div>
+            <div>
+              <label class="text-sm text-gray-600">Phone</label>
+              <input type="tel" id="phone" class="mt-1 w-full border border-gray-200 rounded-md p-3" required>
+            </div>
+            <div class="md:col-span-2">
+              <label class="text-sm text-gray-600">City</label>
+              <input type="text" id="city" class="mt-1 w-full border border-gray-200 rounded-md p-3">
+            </div>
+            <div class="md:col-span-2">
+              <label class="text-sm text-gray-600">Message</label>
+              <textarea id="message" rows="4" class="mt-1 w-full border border-gray-200 rounded-md p-3" required></textarea>
+            </div>
+            <div class="md:col-span-2 flex items-center gap-4">
+              <button type="submit" class="py-3 px-6 bg-accent text-white rounded-lg">Submit</button>
+              <a href="https://wa.me/919000000000" target="_blank" class="inline-flex items-center gap-2 py-3 px-4 border border-gray-200 rounded-lg hover:bg-green-50">
+                <i class="fab fa-whatsapp text-green-500"></i>
+                <span>WhatsApp +91 9317603825</span>
+              </a>
+            </div>
+          </form>
+          <div id="formSuccess" class="hidden mt-4 p-4 bg-green-50 border border-green-100 rounded">Thanks! Your message has been received.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-white border-t border-gray-100 py-8">
+      <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-4">
+        <div>
+          <div class="font-semibold">AURA INTERIORS</div>
+          <div class="text-sm text-gray-500">123 Design Street, City, Country</div>
+        </div>
+        <div class="flex items-center gap-4">
+          <a href="#" class="text-gray-600 hover:text-accent"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="text-gray-600 hover:text-accent"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="text-gray-600 hover:text-accent"><i class="fab fa-pinterest"></i></a>
+        </div>
+        <div class="text-sm text-gray-400"> 2026 AURA INTERIORS. All rights reserved.</div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
